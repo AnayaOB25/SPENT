@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPENT | Spending</title>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>SPENT</h2>
+                <p>Student Finance Tracker</p>
+            </div>
+
+            <nav class="navigation">
+                <a href="index.html" class="nav-link">Dashboard</a>
+                <a href="add-expense.html" class="nav-link">Add Expense</a>
+                <a href="spending.html" class="nav-link active">Spending</a>
+                <a href="savings.html" class="nav-link">Savings</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>Take control of your money.</p>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Page Header -->
+            <header class="top-header">
+                <div>
+                    <p class="eyebrow">EXPENSE MANAGEMENT</p>
+                    <h1>Spending</h1>
+                    <p>Understand your spending habits and track your expenses.</p>
+                </div>
+
+                <div class="user-profile">
+                    <div class="user-avatar">U</div>
+                    <span>User</span>
+                </div>
+            </header>
+
+
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+                <h2>Your Spending Overview</h2>
+                <p>Review your expenses and see where your money goes.</p>
+            </section>
+
+
+            <!-- Spending Summary -->
+            <section class="summary-cards">
+
+                <article class="summary-card">
+                    <p>Total Spent</p>
+                    <h2 id="spending-total">$0.00</h2>
+                    <span>Based on recorded expenses</span>
+                </article>
+
+                <article class="summary-card">
+                    <p>Number of Expenses</p>
+                    <h2 id="spending-count">0</h2>
+                    <span>Total recorded transactions</span>
+                </article>
+
+                <article class="summary-card">
+                    <p>Average Expense</p>
+                    <h2 id="average-expense">$0.00</h2>
+                    <span>Average amount per transaction</span>
+                </article>
+
+            </section>
+
+
+            <!-- Spending Breakdown -->
+            <section class="dashboard-card spending-breakdown-card">
+
+                <div class="section-heading">
+                    <div>
+                        <h3>Spending by Category</h3>
+                        <p>See how your expenses are distributed.</p>
+                    </div>
+
+                    <select id="spending-filter">
+                        <option value="month">This Month</option>
+                        <option value="week">This Week</option>
+                        <option value="all">All Time</option>
+                    </select>
+                </div>
+
+                <div id="category-breakdown" class="category-breakdown">
+
+                    <div class="empty-state">
+                        <h3>No spending data yet</h3>
+                        <p>Your category breakdown will appear after you add expenses.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Expense History -->
+            <section class="dashboard-card spending-history-card">
+
+                <div class="section-heading">
+                    <div>
+                        <h3>Transaction History</h3>
+                        <p>Review your recorded expenses.</p>
+                    </div>
+
+                    <a href="add-expense.html" class="primary-button">
+                        + Add Expense
+                    </a>
+                </div>
+
+                <div class="expense-table-wrapper">
+
+                    <table class="expense-table">
+
+                        <thead>
+                            <tr>
+                                <th>Expense</th>
+                                <th>Category</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="spending-list">
+                            <tr>
+                                <td colspan="5" class="empty-table-message">
+                                    No expenses recorded yet.
+                                </td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

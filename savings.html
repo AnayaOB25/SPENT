@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPENT | Savings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>SPENT</h2>
+                <p>Student Finance Tracker</p>
+            </div>
+
+            <nav class="navigation">
+                <a href="index.html" class="nav-link">Dashboard</a>
+                <a href="add-expense.html" class="nav-link">Add Expense</a>
+                <a href="spending.html" class="nav-link">Spending</a>
+                <a href="savings.html" class="nav-link active">Savings</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>Take control of your money.</p>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Page Header -->
+            <header class="top-header">
+                <div>
+                    <p class="eyebrow">FINANCIAL PLANNING</p>
+                    <h1>Savings</h1>
+                    <p>Set goals, track your progress, and build your savings.</p>
+                </div>
+
+                <div class="user-profile">
+                    <div class="user-avatar">U</div>
+                    <span>User</span>
+                </div>
+            </header>
+
+
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+                <h2>Your Savings Journey</h2>
+                <p>Small steps today can help you reach your bigger goals.</p>
+            </section>
+
+
+            <!-- Savings Summary -->
+            <section class="summary-cards">
+
+                <article class="summary-card">
+                    <p>Total Saved</p>
+                    <h2 id="total-saved">$0.00</h2>
+                    <span>Across all savings goals</span>
+                </article>
+
+                <article class="summary-card">
+                    <p>Total Goal Amount</p>
+                    <h2 id="total-savings-goal">$0.00</h2>
+                    <span>Your combined savings targets</span>
+                </article>
+
+                <article class="summary-card">
+                    <p>Goals Completed</p>
+                    <h2 id="completed-goals">0</h2>
+                    <span>Goals you have reached</span>
+                </article>
+
+            </section>
+
+
+            <!-- Savings Page Layout -->
+            <section class="savings-page-layout">
+
+                <!-- Create Savings Goal -->
+                <article class="dashboard-card savings-form-card">
+
+                    <div class="section-heading">
+                        <div>
+                            <h3>Create a Savings Goal</h3>
+                            <p>What are you saving for?</p>
+                        </div>
+                    </div>
+
+                    <form id="savings-form">
+
+                        <div class="form-group full-width">
+                            <label for="goal-name">Goal Name</label>
+                            <input
+                                type="text"
+                                id="goal-name"
+                                placeholder="Example: Emergency Fund"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="goal-amount">Target Amount ($)</label>
+                            <input
+                                type="number"
+                                id="goal-amount"
+                                placeholder="0.00"
+                                min="0.01"
+                                step="0.01"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="amount-saved">Amount Already Saved ($)</label>
+                            <input
+                                type="number"
+                                id="amount-saved"
+                                placeholder="0.00"
+                                min="0"
+                                step="0.01"
+                                value="0"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="goal-date">Target Date</label>
+                            <input
+                                type="date"
+                                id="goal-date"
+                            >
+                        </div>
+
+                        <div class="form-actions full-width">
+                            <button type="reset" class="secondary-button">
+                                Clear Form
+                            </button>
+
+                            <button type="submit" class="primary-button">
+                                Create Goal
+                            </button>
+                        </div>
+
+                    </form>
+
+                </article>
+
+
+                <!-- Savings Tip -->
+                <aside class="dashboard-card savings-tip-card">
+
+                    <p class="eyebrow">SAVINGS TIP</p>
+                    <h3>Start Small</h3>
+
+                    <p>
+                        You do not need to save a large amount all at once.
+                        Setting aside a little money consistently can help
+                        you reach your goals over time.
+                    </p>
+
+                    <div class="tip-divider"></div>
+
+                    <h4>Stay Consistent</h4>
+
+                    <p>
+                        Check your progress regularly and adjust your goals
+                        as your budget changes.
+                    </p>
+
+                </aside>
+
+            </section>
+
+
+            <!-- Savings Goals -->
+            <section class="dashboard-card savings-goals-card">
+
+                <div class="section-heading">
+                    <div>
+                        <h3>Your Savings Goals</h3>
+                        <p>Keep track of what you are working toward.</p>
+                    </div>
+                </div>
+
+                <div id="savings-goals-list" class="savings-goals-list">
+
+                    <div class="empty-state">
+                        <h3>No savings goals yet</h3>
+                        <p>Create your first savings goal to start tracking your progress.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
